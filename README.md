@@ -18,14 +18,3 @@ ce județe au cel mai mare deficit?
    (unde proximitatea față de București explică parțial oferta locală redusă).
 5. **Rezidenți vs. domiciliu & tipul de spitalizare:** Rata medie este **0,41** la populația rezidentă față de **0,36** la cea după domiciliu (din cauza populației scriptice mai mari).
     Spitalizarea de zi prezintă o neomogenitate mai mare (`CV = 47,8%`) decât internarea continuă (`CV = 31,3%`), fiind concentrată în câteva centre universitare.
-
-## Rezultate vizuale
-
-### Sumar & concluzii
-![Sumar proiect]
-
-### Comparație populație rezidentă vs. domiciliu (Top 8 județe)
-![Comparație rezidenți vs domiciliu]
-
-### Ponderea paturilor pentru cazuri de zi în total paturi (1,4% – 10,4%)
-![Pondere cazuri de zi]
