@@ -1,20 +1,16 @@
-# Capacitatea de spitalizare de zi și continuă în România (2025)
+# Day-Care and Continuous Hospitalization Capacity in Romania (2025)
 
-Analiză statistică descriptivă realizată pe date **INS TEMPO-Online (2025)** pentru cele 42 de județe/entități din România (8.834 paturi pentru cazuri de zi și 137.269 paturi pentru internare continuă).
+Descriptive statistics analysis based on **INS TEMPO-Online (2025)** data for Romania's 42 counties/entities (8,834 day-care beds and 137,269 continuous inpatient beds).
 
-## Întrebarea de la care am pornit
-Cum este distribuită capacitatea spitalelor din România (în special paturile pentru cazuri de zi) între județe, cât de mare este inegalitatea raportată la populația rezidentă vs. populația după domiciliu și 
-ce județe au cel mai mare deficit?
+## Research Question
+How is hospital capacity in Romania (especially day-care beds) distributed across counties, how large is the inequality when comparing resident population vs. domicile population, and which counties face the largest deficit?
 
-## Instrumente folosite
-- **Microsoft Excel**: VLOOKUP, XLOOKUP, RANK, tabele comparative
-- **Statistică descriptivă**: medie, mediană, abatere standard, coeficient de variație (CV)
-- **Vizualizare date**: grafice comparative și foaie de sumar cu navigare internă
+## Tools Used
+- **Microsoft Excel**: VLOOKUP, XLOOKUP, RANK, comparative tables
+- **Descriptive Statistics**: mean, median, standard deviation, coefficient of variation (CV)
+- **Data Visualization**: comparative charts and a summary sheet with internal navigation
 
-## Ce spun datele (3 concluzii cheie)
-1. **Volum brut vs. raportat la populație:** În cifre brute, Bucureștiul domină detașat (1.574 paturi de zi față de 505 în Mureș), iar dispersia pare uriașă (`CV = 118,2%`). Raportat la 1.000 de locuitori rezidenți,
-    `CV` scade la `47,8%`, iar **Mureșul (0,97)** depășește **Bucureștiul (0,92)**.
-3. **Inegalitatea accesului:** Un locuitor rezident din Mureș sau București are acces la aproape de **10–13 ori mai multe** paturi de spitalizare de zi decât unul din **Olt (0,07)** sau **Ilfov (0,10)**
-   (unde proximitatea față de București explică parțial oferta locală redusă).
-5. **Rezidenți vs. domiciliu & tipul de spitalizare:** Rata medie este **0,41** la populația rezidentă față de **0,36** la cea după domiciliu (din cauza populației scriptice mai mari).
-    Spitalizarea de zi prezintă o neomogenitate mai mare (`CV = 47,8%`) decât internarea continuă (`CV = 31,3%`), fiind concentrată în câteva centre universitare.
+## Key Findings
+1. **Raw volume vs. population-adjusted rates:** In raw numbers, Bucharest clearly leads (1,574 day-care beds vs. 505 in Mureș), making dispersion look extreme (`CV = 118.2%`). Per 1,000 residents, `CV` drops to `47.8%`, and **Mureș (0.97)** overtakes **Bucharest (0.92)**.
+2. **Access inequality:** A resident of Mureș or Bucharest has access to roughly **10–13 times more** day-care beds than a resident of **Olt (0.07)** or **Ilfov (0.10)** (where proximity to Bucharest partially explains lower local supply).
+3. **Residents vs. domicile & care type:** The average rate is **0.41** for resident population vs. **0.36** for domicile population (due to higher registered/domicile counts). Day-care hospitalization shows higher heterogeneity (`CV = 47.8%`) than continuous inpatient care (`CV = 31.3%`), being concentrated in a few university centers.
